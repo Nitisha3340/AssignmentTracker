@@ -9,8 +9,19 @@ def view_assignments():
     for i, task in enumerate(assignments, 1):
         print(i, task)
 
+# New feature
+def remove_assignment(name):
+    if name in assignments:
+        assignments.remove(name)
+        print("Assignment removed:", name)
+    else:
+        print("Assignment not found")
+
 add_assignment("Cloud Computing")
 add_assignment("Artificial Intelligence")
 add_assignment("DevOps Lab")
 
+view_assignments()
+
+remove_assignment("DevOps Lab")
 view_assignments()
